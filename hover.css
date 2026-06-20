@@ -1,0 +1,9 @@
+img:hover{
+    transition: all .1s linear;
+    box-shadow: 4px 10px 24px -2px #000000;
+    cursor: pointer;
+}
+
+li:hover{
+    text-decoration: underline;
+}
